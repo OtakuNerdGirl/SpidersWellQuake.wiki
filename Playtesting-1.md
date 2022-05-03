@@ -1,1 +1,1 @@
-Playtesting
+I had people playtest my map to help with further iterations and to see if anything needs to be changed and overhauled in terms of gameplay and encounters. 
