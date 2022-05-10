@@ -9,5 +9,6 @@ I like the torches and I wanted to make sure the wall and ceiling textures were 
 
 ![Screenshot (95)](https://user-images.githubusercontent.com/49170905/167635975-198b8818-d257-4e5c-9e3f-9dfdc5ef96c5.png)
 
+With this second room having more of an industrial kitchen/metallic feel I wanted the lighting to be a little darker but not pitch black dark except for one corner where there's a hidden enemy. I had fun using the flames to sort of recreate a stove top for this room and I think it turned out cool in the end, 
 
 
