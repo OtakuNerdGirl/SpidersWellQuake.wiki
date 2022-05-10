@@ -1,1 +1,1 @@
-Lighting and Textures page 
+After finishing up the graybox for Spiders Well the next step in the process was to put in the textures and lighting. I first start off with textures as I can do some tests before lighting to make sure they are all sitting how I want them to on the walls and objects in the level. I used a custom wad for the level, pulling different textures that I wanted into one, easy to use wad to put into trenchbroom for my level   
