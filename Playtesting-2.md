@@ -9,4 +9,4 @@ This is the page for the feedback on Spiders Well from the second round of playt
 # Priorities in Next Iterations include:
 * Extending the last hallway and remove some of the barriers on top of the platform for the three knight encounter 
 * Tone down the lighting in the first room. Too many torches 
-* Add intermission ending to level 
+* Add congratulations/ending to level 
